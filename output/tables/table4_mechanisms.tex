@@ -1,0 +1,23 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Suggestive Evidence on Potential Transmission Channels}
+\begin{tabular}{l*{7}{c}}
+\toprule
+                &\multicolumn{1}{c}{Access to credit}&\multicolumn{1}{c}{Financial obstacle}&\multicolumn{1}{c}{Electricity obstacle}&\multicolumn{1}{c}{Generator ownership}&\multicolumn{1}{c}{Log energy intensity}&\multicolumn{1}{c}{New product}&\multicolumn{1}{c}{New process}\\
+\midrule
+Severe thermal shock&    0.043\sym{*}  &    0.241\sym{*}  &    0.267\sym{**} &    0.043         &   -0.371\sym{***}&    0.004         &   -0.022         \\
+                &  (0.024)         &  (0.132)         &  (0.130)         &  (0.031)         &  (0.115)         &  (0.060)         &  (0.051)         \\
+CB Adoption     &    0.095\sym{**} &    0.086         &    0.338         &    0.095         &    0.028         &   -0.038         &   -0.132\sym{**} \\
+                &  (0.042)         &  (0.199)         &  (0.252)         &  (0.071)         &  (0.163)         &  (0.064)         &  (0.065)         \\
+Severe thermal shock x CB Adoption&   -0.025         &   -0.035         &   -0.112         &   -0.003         &    0.376\sym{***}&    0.046         &    0.071\sym{*}  \\
+                &  (0.039)         &  (0.184)         &  (0.182)         &  (0.037)         &  (0.132)         &  (0.058)         &  (0.039)         \\
+\midrule
+Observations    &    36199         &    36597         &    37015         &    37117         &    28714         &    36534         &    36313         \\
+R-squared       &    0.135         &    0.138         &    0.166         &    0.274         &    0.072         &    0.141         &    0.247         \\
+Country FE      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+\bottomrule
+\multicolumn{8}{l}{\footnotesize Dep. var. col.(1): Credit. Col.(2): Financial obstacle. Col.(3): Electricity obstacle. Col.(4): Generator. Col.(5): Energy intensity. Cols.(6)-(7): new product, new process. SE clustered at country level. * p<0.1, ** p<0.05, *** p<0.01.}\\
+\multicolumn{8}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
