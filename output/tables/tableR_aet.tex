@@ -1,0 +1,24 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Altonji and negative weights}
+\begin{tabular}{l*{2}{c}}
+\toprule
+                &\multicolumn{2}{c}{Selection on unobservables}\\\cmidrule(lr){2-3}
+                &\multicolumn{1}{c}{Restricted}&\multicolumn{1}{c}{Full controls}\\
+\midrule
+Severe thermal shock&   -0.330\sym{*}  &   -0.503\sym{**} \\
+                &  (0.186)         &  (0.202)         \\
+CB Adoption     &    0.041         &    0.558         \\
+                &  (0.315)         &  (0.346)         \\
+Severe thermal shock x CB Adoption&    0.525\sym{***}&    0.572\sym{**} \\
+                &  (0.158)         &  (0.221)         \\
+\midrule
+Observations    &    37869         &    37163         \\
+R-squared       &    0.699         &    0.719         \\
+Country FE      &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         \\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize AET ratio =  %6.2f 12.15008164494505 . Ratio > 1 implies robust to unobservables. Negative weights test via twowayfeweights. SE clustered at country level. * p<0.1, ** p<0.05, *** p<0.01.}\\
+\multicolumn{3}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
