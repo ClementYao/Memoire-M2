@@ -1,0 +1,30 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Heterogeneity by external finance dependence}
+\begin{tabular}{l*{1}{c}}
+\toprule
+                &\multicolumn{1}{c}{Log labor productivity}\\\cmidrule(lr){2-2}
+                &\multicolumn{1}{c}{(1)}\\
+\midrule
+Severe thermal shock&   -0.628\sym{**} \\
+                &  (0.231)         \\
+\addlinespace
+CB Adoption     &    0.646\sym{*}  \\
+                &  (0.332)         \\
+\addlinespace
+Severe thermal shock x CB Adoption&    0.715\sym{***}\\
+                &  (0.230)         \\
+\addlinespace
+Severe thermal shock x CB Adoption x EFD&   -0.514         \\
+                &  (0.334)         \\
+\midrule
+Observations    &    17159         \\
+R-squared       &    0.749         \\
+Country FE      &      Yes         \\
+Year FE         &      Yes         \\
+Sample          &Manufacturing (ISIC 10-33)         \\
+\bottomrule
+\multicolumn{2}{l}{\footnotesize Sample: manufacturing strict ISIC 10-33. SE clustered at country level. * p<0.1, ** p<0.05, *** p<0.01.}\\
+\multicolumn{2}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
