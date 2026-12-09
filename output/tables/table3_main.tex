@@ -1,0 +1,29 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{CB Adoption as a buffer against severe thermal shocks}
+\begin{tabular}{l*{2}{c}}
+\toprule
+                &\multicolumn{2}{c}{Log labor productivity}\\\cmidrule(lr){2-3}
+                &\multicolumn{1}{c}{TWFE}&\multicolumn{1}{c}{DDD}\\
+\midrule
+Thermal shock   &   -0.100         &                  \\
+                &  (0.160)         &                  \\
+Thermal shock x CB Adoption&   -0.102         &                  \\
+                &  (0.156)         &                  \\
+CB Adoption     &    0.919\sym{**} &    0.558         \\
+                &  (0.375)         &  (0.346)         \\
+Severe thermal shock&                  &   -0.503\sym{**} \\
+                &                  &  (0.202)         \\
+Severe thermal shock x CB Adoption&                  &    0.572\sym{**} \\
+                &                  &  (0.221)         \\
+\midrule
+Observations    &    37163         &    37163         \\
+R-squared       &    0.719         &    0.719         \\
+Country FE      &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         \\
+Shock type      &Continuous         &   Binary         \\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize SE clustered at country level. * p<0.1, ** p<0.05, *** p<0.01.}\\
+\multicolumn{3}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
