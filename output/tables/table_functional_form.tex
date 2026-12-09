@@ -1,0 +1,29 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Functional form test}
+\begin{tabular}{l*{4}{c}}
+\toprule
+                &\multicolumn{4}{c}{Log labor productivity}                                 \\\cmidrule(lr){2-5}
+                &\multicolumn{1}{c}{Linear}&\multicolumn{1}{c}{Quadratic}&\multicolumn{1}{c}{Cubic}&\multicolumn{1}{c}{Degree 4}\\
+\midrule
+Thermal Shock   &   -0.298         &    0.650         &    1.457         &    1.566\sym{*}  \\
+                &  (0.272)         &  (0.646)         &  (0.889)         &  (0.890)         \\
+\addlinespace
+Thermal shock$^{2}$&                  &   -0.445\sym{*}  &   -1.483\sym{**} &   -1.875         \\
+                &                  &  (0.223)         &  (0.664)         &  (1.244)         \\
+\addlinespace
+Thermal shock$^{3}$&                  &                  &    0.297\sym{*}  &    0.610         \\
+                &                  &                  &  (0.153)         &  (0.897)         \\
+\addlinespace
+Thermal shock$^{4}$&                  &                  &                  &   -0.069         \\
+                &                  &                  &                  &  (0.193)         \\
+\midrule
+Observations    &    37163         &    37163         &    37163         &    37163         \\
+R-squared       &    0.723         &    0.725         &    0.726         &    0.726         \\
+Country FE      &      Yes         &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         &      Yes         \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize Turning point (quadratic):  %5.3f . C (SE =  %5.3f . , p = 0.056). Estimated via delta method (nlcom). SE clustered at country level. * p<0.1, ** p<0.05, *** p<0.01.}\\
+\multicolumn{5}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
