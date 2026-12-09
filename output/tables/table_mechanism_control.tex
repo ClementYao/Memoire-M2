@@ -1,0 +1,16 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{DDD interaction with and without controlling for each mechanism variable}
+\begin{tabular}{l*{14}{c}}
+\toprule
+                &\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+Loan}&\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+ObstFin}&\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+ObstElec}&\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+Generator}&\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+Energy}&\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+NewProd}&\multicolumn{1}{c}{Base}&\multicolumn{1}{c}{+NewProc}\\
+\midrule
+Severe thermal shock x CB Adoption&    0.544\sym{**} &    0.552\sym{**} &    0.568\sym{**} &    0.566\sym{**} &    0.564\sym{**} &    0.561\sym{**} &    0.573\sym{**} &    0.574\sym{**} &    0.462\sym{*}  &    0.617\sym{**} &    0.594\sym{**} &    0.589\sym{**} &    0.585\sym{**} &    0.573\sym{**} \\
+                &  (0.227)         &  (0.230)         &  (0.223)         &  (0.225)         &  (0.220)         &  (0.220)         &  (0.222)         &  (0.222)         &  (0.258)         &  (0.258)         &  (0.227)         &  (0.228)         &  (0.228)         &  (0.228)         \\
+\midrule
+Observations    &    36199         &    36199         &    36597         &    36597         &    37015         &    37015         &    37117         &    37117         &    28714         &    28714         &    36534         &    36534         &    36313         &    36313         \\
+\bottomrule
+\multicolumn{15}{l}{\footnotesize Outcome: log labor productivity. Coefficient shown: Severe thermal shock x CB Adoption. Base and control columns of each pair estimated on the same sample. SE clustered at country level. * p<0.1, ** p<0.05, *** p<0.01.}\\
+\multicolumn{15}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
