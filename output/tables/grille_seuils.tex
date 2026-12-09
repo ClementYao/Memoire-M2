@@ -1,0 +1,41 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Sensitivity to the threshold used to define the Severe thermal shock}
+\begin{tabular}{l*{5}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}\\
+                &\multicolumn{1}{c}{P70}&\multicolumn{1}{c}{P75}&\multicolumn{1}{c}{P80}&\multicolumn{1}{c}{P85}&\multicolumn{1}{c}{P90}\\
+\midrule
+Thermal shock (P70)&   -0.472\sym{***}&                  &                  &                  &                  \\
+                &  (0.155)         &                  &                  &                  &                  \\
+CB Adoption     &    0.656\sym{*}  &    0.617\sym{*}  &    0.720\sym{*}  &    0.861\sym{**} &    0.809\sym{*}  \\
+                &  (0.356)         &  (0.356)         &  (0.382)         &  (0.397)         &  (0.403)         \\
+Shock (P70) x CB Adoption&    0.330\sym{*}  &                  &                  &                  &                  \\
+                &  (0.176)         &                  &                  &                  &                  \\
+Thermal shock (P75)&                  &   -0.404\sym{**} &                  &                  &                  \\
+                &                  &  (0.192)         &                  &                  &                  \\
+Shock (P75) x CB Adoption&                  &    0.484\sym{**} &                  &                  &                  \\
+                &                  &  (0.214)         &                  &                  &                  \\
+Thermal shock (P80)&                  &                  &   -0.192         &                  &                  \\
+                &                  &                  &  (0.179)         &                  &                  \\
+Shock (P80) x CB Adoption&                  &                  &    0.350         &                  &                  \\
+                &                  &                  &  (0.230)         &                  &                  \\
+Thermal shock (P85)&                  &                  &                  &   -0.374         &                  \\
+                &                  &                  &                  &  (0.274)         &                  \\
+Shock (P85) x CB Adoption&                  &                  &                  &    0.020         &                  \\
+                &                  &                  &                  &  (0.318)         &                  \\
+Thermal shock (P90)&                  &                  &                  &                  &   -0.308         \\
+                &                  &                  &                  &                  &  (0.240)         \\
+Shock (P90) x CB Adoption&                  &                  &                  &                  &    0.099         \\
+                &                  &                  &                  &                  &  (0.355)         \\
+\midrule
+Observations    &    37163         &    37163         &    37163         &    37163         &    37163         \\
+\%of Severe Heat &     29.7         &     24.6         &     19.7         &     14.8         &      9.9         \\
+R-squared       &    0.719         &    0.719         &    0.718         &    0.719         &    0.719         \\
+Country FE      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{6}{l}{\footnotesize \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+\end{table}
